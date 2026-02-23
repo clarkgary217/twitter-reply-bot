@@ -1,0 +1,21 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.Python
+
+# Node
+node_modules/
+
+# Runtime files
+.replied_ids
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

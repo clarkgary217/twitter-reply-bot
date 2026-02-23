@@ -1,0 +1,35 @@
+# Target accounts for auto-replies
+# Add accounts you want to monitor for engagement opportunities
+
+# NBA
+ShamsCharania
+wojespn
+ChrisBHaynes
+WindhorstESPN
+KevinOConnorNBA
+LegionHoops
+espn_nba
+thehoopcentral
+
+# NFL
+AdamSchefter
+RapSheet
+MySportsUpdate
+PFF
+ProFootballTalk
+FieldYates
+
+# MLB
+Ken_Rosenthal
+JeffPassan
+MLBNetwork
+MLBTradeRumors
+
+# Sports Media
+espn
+BleacherReport
+
+# Betting Community
+# Add betting-focused accounts here
+# EVBettors
+# PlusEVAnalytics
